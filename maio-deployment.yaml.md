@@ -35,7 +35,6 @@ spec:
       - image: hrchu/mogilefs-all-in-one
         name: maio
         env:
-          # Use secret in real usage
         - name: DOMAIN_NAME
           value: testdomain
         - name: CLASS_NAMES
